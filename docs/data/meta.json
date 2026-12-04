@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-04 05:13",
- "generated_iso": "2026-12-04T05:13:04+08:00",
+ "generated": "2026-12-04 18:50",
+ "generated_iso": "2026-12-04T18:50:21+08:00",
  "source": "Yahoo Finance (yfinance, auto_adjust=True)",
  "base": {
   "key": "TWII",
@@ -127,10 +127,10 @@
   "TWII": {
    "ticker": "^TWII",
    "status": "ok",
-   "rows": 5362,
+   "rows": 5364,
    "first": "2005-01-03",
-   "last": "2026-12-02",
-   "last_close": 41252.01171875,
+   "last": "2026-12-04",
+   "last_close": 40963.4609375,
    "removed": []
   },
   "SOX": {
@@ -139,16 +139,16 @@
    "rows": 5515,
    "first": "2005-01-03",
    "last": "2026-12-03",
-   "last_close": 10002.2939453125,
+   "last_close": 10002.2900390625,
    "removed": []
   },
   "TSMC": {
    "ticker": "2330.TW",
    "status": "ok",
-   "rows": 5387,
+   "rows": 5389,
    "first": "2005-01-03",
-   "last": "2026-12-02",
-   "last_close": 2310.0,
+   "last": "2026-12-04",
+   "last_close": 2260.0,
    "removed": []
   },
   "TSM": {
@@ -157,16 +157,16 @@
    "rows": 5515,
    "first": "2005-01-03",
    "last": "2026-12-03",
-   "last_close": 375.739990234375,
+   "last_close": 376.04998779296875,
    "removed": []
   },
   "TWD": {
    "ticker": "TWD=X",
    "status": "ok",
-   "rows": 5327,
+   "rows": 5328,
    "first": "2006-05-16",
-   "last": "2026-12-03",
-   "last_close": 32.9109992980957,
+   "last": "2026-12-04",
+   "last_close": 33.02399826049805,
    "removed": [
     "2011-10-25:1.8015",
     "2014-12-31:3.67"
@@ -175,19 +175,19 @@
   "DXY": {
    "ticker": "DX-Y.NYB",
    "status": "ok",
-   "rows": 5521,
+   "rows": 5522,
    "first": "2005-01-03",
-   "last": "2026-12-03",
-   "last_close": 105.07599639892578,
+   "last": "2026-12-04",
+   "last_close": 105.25399780273438,
    "removed": []
   },
   "EUR": {
    "ticker": "EURUSD=X",
    "status": "ok",
-   "rows": 5682,
+   "rows": 5683,
    "first": "2005-01-03",
-   "last": "2026-12-03",
-   "last_close": 1.0818997621536255,
+   "last": "2026-12-04",
+   "last_close": 1.0800302028656006,
    "removed": [
     "2008-01-08:1.5571",
     "2008-02-08:1.5571",
@@ -201,25 +201,25 @@
    "rows": 5510,
    "first": "2005-01-03",
    "last": "2026-12-03",
-   "last_close": 5.075999736785889,
+   "last_close": 5.076000213623047,
    "removed": []
   },
   "GOLD": {
    "ticker": "GC=F",
    "status": "ok",
-   "rows": 5511,
+   "rows": 5512,
    "first": "2005-01-03",
-   "last": "2026-12-03",
-   "last_close": 3768.89990234375,
+   "last": "2026-12-04",
+   "last_close": 3665.89990234375,
    "removed": []
   },
   "BTC": {
    "ticker": "BTC-USD",
    "status": "ok",
-   "rows": 4461,
+   "rows": 4462,
    "first": "2014-09-17",
-   "last": "2026-12-03",
-   "last_close": 52007.51171875,
+   "last": "2026-12-04",
+   "last_close": 51321.609375,
    "removed": []
   }
  }
