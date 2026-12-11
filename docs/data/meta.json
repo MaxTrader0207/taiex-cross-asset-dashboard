@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-11 08:05",
- "generated_iso": "2026-12-11T08:05:23+08:00",
+ "generated": "2026-12-11 19:11",
+ "generated_iso": "2026-12-11T19:11:28+08:00",
  "source": "Yahoo Finance (yfinance, auto_adjust=True)",
  "base": {
   "key": "TWII",
@@ -127,10 +127,10 @@
   "TWII": {
    "ticker": "^TWII",
    "status": "ok",
-   "rows": 5367,
+   "rows": 5369,
    "first": "2005-01-03",
-   "last": "2026-12-09",
-   "last_close": 38633.2890625,
+   "last": "2026-12-11",
+   "last_close": 36814.390625,
    "removed": []
   },
   "SOX": {
@@ -139,16 +139,16 @@
    "rows": 5520,
    "first": "2005-01-03",
    "last": "2026-12-10",
-   "last_close": 8794.9453125,
+   "last_close": 8794.9501953125,
    "removed": []
   },
   "TSMC": {
    "ticker": "2330.TW",
    "status": "ok",
-   "rows": 5393,
+   "rows": 5394,
    "first": "2005-01-03",
-   "last": "2026-12-10",
-   "last_close": 2110.0,
+   "last": "2026-12-11",
+   "last_close": 2010.0,
    "removed": []
   },
   "TSM": {
@@ -166,7 +166,7 @@
    "rows": 5333,
    "first": "2006-05-16",
    "last": "2026-12-11",
-   "last_close": 33.03499984741211,
+   "last_close": 33.04399871826172,
    "removed": [
     "2011-10-25:1.8015",
     "2014-12-31:3.67"
@@ -175,10 +175,10 @@
   "DXY": {
    "ticker": "DX-Y.NYB",
    "status": "ok",
-   "rows": 5526,
+   "rows": 5527,
    "first": "2005-01-03",
-   "last": "2026-12-10",
-   "last_close": 105.6969985961914,
+   "last": "2026-12-11",
+   "last_close": 105.08799743652344,
    "removed": []
   },
   "EUR": {
@@ -187,7 +187,7 @@
    "rows": 5688,
    "first": "2005-01-03",
    "last": "2026-12-11",
-   "last_close": 1.0771219730377197,
+   "last_close": 1.0831888914108276,
    "removed": [
     "2008-01-08:1.5571",
     "2008-02-08:1.5571",
@@ -207,19 +207,19 @@
   "GOLD": {
    "ticker": "GC=F",
    "status": "ok",
-   "rows": 5516,
+   "rows": 5517,
    "first": "2005-01-03",
-   "last": "2026-12-10",
-   "last_close": 3689.699951171875,
+   "last": "2026-12-11",
+   "last_close": 3752.0,
    "removed": []
   },
   "BTC": {
    "ticker": "BTC-USD",
    "status": "ok",
-   "rows": 4468,
+   "rows": 4469,
    "first": "2014-09-17",
    "last": "2026-12-11",
-   "last_close": 46917.96875,
+   "last_close": 46851.12890625,
    "removed": []
   }
  }
