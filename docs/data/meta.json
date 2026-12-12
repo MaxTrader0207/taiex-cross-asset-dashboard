@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12 08:27",
- "generated_iso": "2026-12-12T08:27:46+08:00",
+ "generated": "2026-12-12 19:31",
+ "generated_iso": "2026-12-12T19:31:12+08:00",
  "source": "Yahoo Finance (yfinance, auto_adjust=True)",
  "base": {
   "key": "TWII",
@@ -127,10 +127,10 @@
   "TWII": {
    "ticker": "^TWII",
    "status": "ok",
-   "rows": 5368,
+   "rows": 5369,
    "first": "2005-01-03",
-   "last": "2026-12-10",
-   "last_close": 38880.12109375,
+   "last": "2026-12-11",
+   "last_close": 36814.390625,
    "removed": []
   },
   "SOX": {
@@ -139,7 +139,7 @@
    "rows": 5521,
    "first": "2005-01-03",
    "last": "2026-12-11",
-   "last_close": 9167.837890625,
+   "last_close": 9167.83984375,
    "removed": []
   },
   "TSMC": {
@@ -178,7 +178,7 @@
    "rows": 5527,
    "first": "2005-01-03",
    "last": "2026-12-11",
-   "last_close": 105.49299621582031,
+   "last_close": 105.51000213623047,
    "removed": []
   },
   "EUR": {
@@ -201,7 +201,7 @@
    "rows": 5516,
    "first": "2005-01-03",
    "last": "2026-12-11",
-   "last_close": 4.883000373840332,
+   "last_close": 4.882999897003174,
    "removed": []
   },
   "GOLD": {
@@ -210,16 +210,16 @@
    "rows": 5517,
    "first": "2005-01-03",
    "last": "2026-12-11",
-   "last_close": 3753.39990234375,
+   "last_close": 3743.699951171875,
    "removed": []
   },
   "BTC": {
    "ticker": "BTC-USD",
    "status": "ok",
-   "rows": 4469,
+   "rows": 4470,
    "first": "2014-09-17",
    "last": "2026-12-12",
-   "last_close": 47232.71875,
+   "last_close": 47720.19140625,
    "removed": []
   }
  }
