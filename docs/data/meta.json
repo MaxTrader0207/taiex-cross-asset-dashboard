@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-25 22:45",
- "generated_iso": "2026-12-25T22:45:31+08:00",
+ "generated": "2026-12-26 09:49",
+ "generated_iso": "2026-12-26T09:49:09+08:00",
  "source": "Yahoo Finance (yfinance, auto_adjust=True)",
  "base": {
   "key": "TWII",
@@ -163,10 +163,10 @@
   "TWD": {
    "ticker": "TWD=X",
    "status": "ok",
-   "rows": 5343,
+   "rows": 5342,
    "first": "2006-05-16",
-   "last": "2026-12-25",
-   "last_close": 32.98899841308594,
+   "last": "2026-12-24",
+   "last_close": 33.0536994934082,
    "removed": [
     "2011-10-25:1.8015",
     "2014-12-31:3.67"
@@ -184,10 +184,10 @@
   "EUR": {
    "ticker": "EURUSD=X",
    "status": "ok",
-   "rows": 5698,
+   "rows": 5697,
    "first": "2005-01-03",
-   "last": "2026-12-25",
-   "last_close": 1.0715816020965576,
+   "last": "2026-12-24",
+   "last_close": 1.067463755607605,
    "removed": [
     "2008-01-08:1.5571",
     "2008-02-08:1.5571",
@@ -218,8 +218,8 @@
    "status": "ok",
    "rows": 4483,
    "first": "2014-09-17",
-   "last": "2026-12-25",
-   "last_close": 49470.3984375,
+   "last": "2026-12-26",
+   "last_close": 50010.0,
    "removed": []
   }
  }
