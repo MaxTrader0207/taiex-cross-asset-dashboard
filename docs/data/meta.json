@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-29 01:44",
- "generated_iso": "2026-12-29T01:44:04+08:00",
+ "generated": "2026-12-29 12:01",
+ "generated_iso": "2026-12-29T12:01:58+08:00",
  "source": "Yahoo Finance (yfinance, auto_adjust=True)",
  "base": {
   "key": "TWII",
@@ -127,10 +127,10 @@
   "TWII": {
    "ticker": "^TWII",
    "status": "ok",
-   "rows": 5378,
+   "rows": 5380,
    "first": "2005-01-03",
-   "last": "2026-12-24",
-   "last_close": 38040.01953125,
+   "last": "2026-12-29",
+   "last_close": 38737.76953125,
    "removed": []
   },
   "SOX": {
@@ -139,16 +139,16 @@
    "rows": 5531,
    "first": "2005-01-03",
    "last": "2026-12-28",
-   "last_close": 9661.361328125,
+   "last_close": 9825.07421875,
    "removed": []
   },
   "TSMC": {
    "ticker": "2330.TW",
    "status": "ok",
-   "rows": 5403,
+   "rows": 5405,
    "first": "2005-01-03",
-   "last": "2026-12-24",
-   "last_close": 2120.0,
+   "last": "2026-12-29",
+   "last_close": 2140.0,
    "removed": []
   },
   "TSM": {
@@ -157,16 +157,16 @@
    "rows": 5531,
    "first": "2005-01-03",
    "last": "2026-12-28",
-   "last_close": 343.6311950683594,
+   "last_close": 348.0299987792969,
    "removed": []
   },
   "TWD": {
    "ticker": "TWD=X",
    "status": "ok",
-   "rows": 5343,
+   "rows": 5344,
    "first": "2006-05-16",
-   "last": "2026-12-28",
-   "last_close": 33.04899978637695,
+   "last": "2026-12-29",
+   "last_close": 33.064998626708984,
    "removed": [
     "2011-10-25:1.8015",
     "2014-12-31:3.67"
@@ -178,16 +178,16 @@
    "rows": 5537,
    "first": "2005-01-03",
    "last": "2026-12-28",
-   "last_close": 106.46099853515625,
+   "last_close": 106.45899963378906,
    "removed": []
   },
   "EUR": {
    "ticker": "EURUSD=X",
    "status": "ok",
-   "rows": 5698,
+   "rows": 5699,
    "first": "2005-01-03",
-   "last": "2026-12-28",
-   "last_close": 1.066894292831421,
+   "last": "2026-12-29",
+   "last_close": 1.0667804479599,
    "removed": [
     "2008-01-08:1.5571",
     "2008-02-08:1.5571",
@@ -210,7 +210,7 @@
    "rows": 5527,
    "first": "2005-01-03",
    "last": "2026-12-28",
-   "last_close": 3601.800048828125,
+   "last_close": 3628.89990234375,
    "removed": []
   },
   "BTC": {
@@ -218,8 +218,8 @@
    "status": "ok",
    "rows": 4486,
    "first": "2014-09-17",
-   "last": "2026-12-28",
-   "last_close": 48572.55859375,
+   "last": "2026-12-29",
+   "last_close": 49062.44140625,
    "removed": []
   }
  }
