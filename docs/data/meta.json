@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31 09:58",
- "generated_iso": "2026-12-31T09:58:52+08:00",
+ "generated": "2026-12-31 23:15",
+ "generated_iso": "2026-12-31T23:15:44+08:00",
  "source": "Yahoo Finance (yfinance, auto_adjust=True)",
  "base": {
   "key": "TWII",
@@ -127,19 +127,19 @@
   "TWII": {
    "ticker": "^TWII",
    "status": "ok",
-   "rows": 5381,
+   "rows": 5382,
    "first": "2005-01-03",
    "last": "2026-12-31",
-   "last_close": 38663.30859375,
+   "last_close": 38835.26953125,
    "removed": []
   },
   "SOX": {
    "ticker": "^SOX",
    "status": "ok",
-   "rows": 5533,
+   "rows": 5534,
    "first": "2005-01-03",
-   "last": "2026-12-30",
-   "last_close": 9491.3505859375,
+   "last": "2026-12-31",
+   "last_close": 9428.02734375,
    "removed": []
   },
   "TSMC": {
@@ -148,16 +148,16 @@
    "rows": 5407,
    "first": "2005-01-03",
    "last": "2026-12-31",
-   "last_close": 2145.0,
+   "last_close": 2150.0,
    "removed": []
   },
   "TSM": {
    "ticker": "TSM",
    "status": "ok",
-   "rows": 5532,
+   "rows": 5534,
    "first": "2005-01-03",
-   "last": "2026-12-29",
-   "last_close": 342.5899963378906,
+   "last": "2026-12-31",
+   "last_close": 340.55999755859375,
    "removed": []
   },
   "TWD": {
@@ -166,7 +166,7 @@
    "rows": 5346,
    "first": "2006-05-16",
    "last": "2026-12-31",
-   "last_close": 33.08700180053711,
+   "last_close": 33.082000732421875,
    "removed": [
     "2011-10-25:1.8015",
     "2014-12-31:3.67"
@@ -175,10 +175,10 @@
   "DXY": {
    "ticker": "DX-Y.NYB",
    "status": "ok",
-   "rows": 5539,
+   "rows": 5540,
    "first": "2005-01-03",
-   "last": "2026-12-30",
-   "last_close": 106.98600006103516,
+   "last": "2026-12-31",
+   "last_close": 107.1240005493164,
    "removed": []
   },
   "EUR": {
@@ -187,7 +187,7 @@
    "rows": 5701,
    "first": "2005-01-03",
    "last": "2026-12-31",
-   "last_close": 1.0595465898513794,
+   "last_close": 1.0579770803451538,
    "removed": [
     "2008-01-08:1.5571",
     "2008-02-08:1.5571",
@@ -198,28 +198,28 @@
   "TNX": {
    "ticker": "^TNX",
    "status": "ok",
-   "rows": 5528,
+   "rows": 5529,
    "first": "2005-01-03",
-   "last": "2026-12-30",
-   "last_close": 5.056000232696533,
+   "last": "2026-12-31",
+   "last_close": 5.164999961853027,
    "removed": []
   },
   "GOLD": {
    "ticker": "GC=F",
    "status": "ok",
-   "rows": 5529,
+   "rows": 5530,
    "first": "2005-01-03",
-   "last": "2026-12-30",
-   "last_close": 3521.60009765625,
+   "last": "2026-12-31",
+   "last_close": 3583.60009765625,
    "removed": []
   },
   "BTC": {
    "ticker": "BTC-USD",
    "status": "ok",
-   "rows": 4488,
+   "rows": 4489,
    "first": "2014-09-17",
    "last": "2026-12-31",
-   "last_close": 50807.328125,
+   "last_close": 50419.30078125,
    "removed": []
   }
  }
