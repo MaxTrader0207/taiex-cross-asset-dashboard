@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01 10:11",
- "generated_iso": "2027-01-01T10:11:33+08:00",
+ "generated": "2027-01-01 23:47",
+ "generated_iso": "2027-01-01T23:47:57+08:00",
  "source": "Yahoo Finance (yfinance, auto_adjust=True)",
  "base": {
   "key": "TWII",
@@ -127,10 +127,10 @@
   "TWII": {
    "ticker": "^TWII",
    "status": "ok",
-   "rows": 5381,
+   "rows": 5382,
    "first": "2005-01-03",
-   "last": "2026-12-30",
-   "last_close": 39075.91015625,
+   "last": "2026-12-31",
+   "last_close": 38835.26953125,
    "removed": []
   },
   "SOX": {
@@ -139,7 +139,7 @@
    "rows": 5534,
    "first": "2005-01-03",
    "last": "2026-12-31",
-   "last_close": 9339.9208984375,
+   "last_close": 9339.919921875,
    "removed": []
   },
   "TSMC": {
@@ -154,10 +154,10 @@
   "TSM": {
    "ticker": "TSM",
    "status": "ok",
-   "rows": 5533,
+   "rows": 5534,
    "first": "2005-01-03",
-   "last": "2026-12-30",
-   "last_close": 341.3800048828125,
+   "last": "2026-12-31",
+   "last_close": 339.0899963378906,
    "removed": []
   },
   "TWD": {
@@ -178,16 +178,16 @@
    "rows": 5540,
    "first": "2005-01-03",
    "last": "2026-12-31",
-   "last_close": 107.4469985961914,
+   "last_close": 107.44000244140625,
    "removed": []
   },
   "EUR": {
    "ticker": "EURUSD=X",
    "status": "ok",
-   "rows": 5701,
+   "rows": 5702,
    "first": "2005-01-03",
-   "last": "2026-12-31",
-   "last_close": 1.059714913368225,
+   "last": "2027-01-01",
+   "last_close": 1.0551862716674805,
    "removed": [
     "2008-01-08:1.5571",
     "2008-02-08:1.5571",
@@ -210,16 +210,16 @@
    "rows": 5530,
    "first": "2005-01-03",
    "last": "2026-12-31",
-   "last_close": 3588.89990234375,
+   "last_close": 3596.699951171875,
    "removed": []
   },
   "BTC": {
    "ticker": "BTC-USD",
    "status": "ok",
-   "rows": 4489,
+   "rows": 4490,
    "first": "2014-09-17",
    "last": "2027-01-01",
-   "last_close": 49159.390625,
+   "last_close": 48929.23046875,
    "removed": []
   }
  }
